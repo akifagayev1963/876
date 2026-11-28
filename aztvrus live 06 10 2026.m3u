@@ -191,6 +191,10 @@ http://178.124.153.123:44400/5kanal
 https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv
 #EXTINF:-1,KINOMIX
 http://93.170.254.17/Kinomiks/index.m3u8
+#EXTINF:-1,SMOTRIM 100 LYUBOV
+https://stream.smotrim.ru/hls2/fasttv01/playlist_2.m3u8
+#EXTINF:-1,SMOTRIM 100 MUJSKOYE KINO
+https://stream.smotrim.ru/hls2/fasttv02/playlist_3.m3u8
 #EXTINF:-1,EUROKINO
 http://176.118.197.101/Evrokino/index.m3u8
 #EXTINF:-1,FTV
