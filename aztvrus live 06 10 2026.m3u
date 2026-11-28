@@ -189,6 +189,8 @@ http://178.134.1.158:8081/TVXXI/index.m3u8
 http://178.124.153.123:44400/5kanal
 #EXTINF:-1,KINOSERIYA
 https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv
+#EXTINF:-1,KINOMIX
+http://93.170.254.17/Kinomiks/index.m3u8
 #EXTINF:-1,EUROKINO
 http://176.118.197.101/Evrokino/index.m3u8
 #EXTINF:-1,FTV
