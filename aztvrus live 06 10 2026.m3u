@@ -31,6 +31,10 @@ https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_tv/v1/vglive-sk-934820/mai
 https://rtmp.showplus.tv/hls/myshow.m3u8
 #EXTINF:-1,KNTV MUSIK
 https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8b
+#EXTINF:-1,VOSTOK MUSIK
+http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
+#EXTINF:-1,MUSIK AZERBAJCAN
+https://cdn-sinematv.yayin.com.tr/sinematv/sinematv/playlist.m3u8
 #EXTINF:-1,TRT MUZIK
 http://tv-trtmuzik.medya.trt.com.tr/master_720.m3u8
 #EXTINF:-1,POWERTURK
@@ -96,8 +100,6 @@ http://185.32.44.154/ntvsport/index.m3u8
 #EXTINF:-1,DMAX HD
 https://tuzcu.ecanlitvizle.live/dmax.m3u8?tkn=tsBIiq_nuT9aRXjIrpZoOw&tms=1790425322&hst=www.ecanlitvizle.live&ip=131.117.140.56&utkn=61ff48af48232abd93aa0668a5b1782f&ch=d-max-canli
 #EXTINF:-1,TRT BELGESEL
-https://d2xwn494f2lep.cloudfront.net/v1/master/80dbfc318ab6b980679b32095ba497236de6d2f9/TRT-Belgesel/master.m3u8
-#EXTINF:-1,TRT BELGESEL HD
 https://tv-trtbelgesel-dai.medya.trt.com.tr/master.m3u8
 #EXTINF:-1,A2 HD
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
@@ -124,7 +126,7 @@ https://live.duhnet.tv//S2/HLS_LIVE/cnnturknp/track_2_550/playlist.m3u8?&live=tr
 #EXTINF:-1,NTV
 https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web
 #EXTINF:-1,HABERTURK
-https://ciner.daioncdn.net/haberturktv/haberturktv_360p.m3u8?sid=8t7koa2uet5l&app=c98ab0b0-50cc-495b-bb37-778e91f5ff5b&ce=3
+https://tv.ensonhaber.com/haberturk/haberturk.m3u8
 #EXTINF:-1,ATV HABER
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8
 #EXTINF:-1,TRT HABER
