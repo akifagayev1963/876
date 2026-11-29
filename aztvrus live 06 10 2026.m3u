@@ -190,7 +190,16 @@ http://178.124.153.123:44400/5kanal
 #EXTINF:-1,KINOSERIYA
 https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv
 #EXTINF:-1,KINOMIX
-http://93.170.254.17/Kinomiks/index.m3u8
+http://93.170.254.17/Ki#EXTINF:-1,APPLE TV DRAMA
+https://bl.rutube.ru/livestream/680dfe110840cf882437082b948578d6/index.m3u8?s=Ik8QSrqzpj6QWNbHbo_E3g&e=2088610116&scheme=https
+#EXTINF:-1,FOX LIFE
+https://bl.rutube.ru/livestream/f27b804a6f805cb66ff83d4930bd17ff/index.m3u8?s=60h9IAEA6akbYgQLX_iStg&e=2089065868&scheme=http
+#EXTINF:-1,FOX HD
+https://bl.rutube.ru/livestream/bcf8e82a331067e567f765d65ed52b21/index.m3u8?s=DJkonOQqp8dVDkghULZx7w&e=2089066052&scheme=https 
+#EXTINF:-1,KINO I JIZN
+https://bl.rutube.ru/livestream/09e51eefa939595a4ac67182c6fb3e4e/index.m3u8?s=cW9JJyihLmQwx48J8gvJIw&e=2074428338&scheme=https
+#EXTINF:-1,CLUB HD
+https://bl.rutube.ru/livestream/99f8f1d827641b766de62fe9023642fa/index.m3u8?s=uagq7qyIq4Aezo9xxqoWOA&e=2087404567&scheme=httpsnomiks/index.m3u8
 #EXTINF:-1,SMOTRIM 100 LYUBOV
 https://stream.smotrim.ru/hls2/fasttv01/playlist_2.m3u8
 #EXTINF:-1,SMOTRIM 100 MUJSKOYE KINO
