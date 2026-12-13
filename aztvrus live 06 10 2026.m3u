@@ -190,7 +190,8 @@ http://178.124.153.123:44400/5kanal
 #EXTINF:-1,KINOSERIYA
 https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv
 #EXTINF:-1,KINOMIX
-http://93.170.254.17/Ki#EXTINF:-1,APPLE TV DRAMA
+http://93.170.254.17/Kinomiks/index.m3u8
+#EXTINF:-1,APPLE TV DRAMA
 https://bl.rutube.ru/livestream/680dfe110840cf882437082b948578d6/index.m3u8?s=Ik8QSrqzpj6QWNbHbo_E3g&e=2088610116&scheme=https
 #EXTINF:-1,FOX LIFE
 https://bl.rutube.ru/livestream/f27b804a6f805cb66ff83d4930bd17ff/index.m3u8?s=60h9IAEA6akbYgQLX_iStg&e=2089065868&scheme=http
