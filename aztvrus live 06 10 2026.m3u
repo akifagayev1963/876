@@ -143,26 +143,30 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor_720p.m3u8
 https://cdn.ntv.ru/ntv7/playlist.m3u8
 #EXTINF:-1,ROSSIYA 1
 https://stream.smotrim.ru/hls2/russia1_plus1/playlist_5.m3u8
-#EXTINF:-1,ROSSIYA 11
-http://31.148.5.241/kanal_2/index.m3u8
-#EXTINF:-1,ROSSIYA 24
+#EXTINF:-1,TV1000
+https://flussonic.mkpnet.ru/tv-aab84159a39fbe84/video.m3u8
+#EXTINF:-1,TV1000 KINO
 http://31.148.5.241/kanal_7/index.m3u8
-#EXTINF:-1,SPAS
-http://31.148.5.241/kanal_12/index.m3u8
+#EXTINF:-1,TV1000 ACTION
+https://flussonic.mkpnet.ru/tv-0991ea2ac6292de8/video.m3u8
+#EXTINF:-1,KINOCAT
+https://flussonic.mkpnet.ru/tv-e055808223a74709/video.m3u8
+#EXTINF:-1,KINOCHIT
+https://flussonic.mkpnet.ru/tv-513b9c22f4277475/video.m3u8
 #EXTINF:-1,PYATNICA
-http://31.148.5.241/kanal_16/index.m3u8
+https://flussonic.mkpnet.ru/tv-7d5e5db805057e8f/video.m3u8
 #EXTINF:-1,РЕН ТВ
 http://31.148.5.241/kanal_11/index.m3u8
 #EXTINF:-1,TVC
 http://31.148.5.241/kanal_10/index.m3u8
 #EXTINF:-1,DOMASNIY
-http://31.148.5.241/kanal_14/index.m3u8
+https://flussonic.mkpnet.ru/tv-b515ccce67923f8a/video.m3u8
 #EXTINF:-1,TNT
 http://31.148.5.241/kanal_19/index.m3u8
 #EXTINF:-1,CTC
-http://31.148.5.241/kanal_13/index.m3u8
+https://flussonic.mkpnet.ru/tv-9cb92ea0862cd7b0/video.m3u8
 #EXTINF:-1,ТВ3
-http://31.148.5.241/kanal_15/index.m3u8
+https://flussonic.mkpnet.ru/tv-b9ddf7deb3d25757/video.m3u8
 #EXTINF:-1,ZVEZDA 
 https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8
 #EXTINF:-1,ZVEZDA PLUS
