@@ -87,18 +87,12 @@ https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_360p.m3u8
 https://mn-nl.mncdn.com/blutv_beyaztv2/live.m3u8
 #EXTINF:-1,TRT 1 360
 https://tv-trt1.medya.trt.com.tr/master_360.m3u8
-#EXTINF:-1,TRT 1 LIVE 360
-https://hatun.livestream.ad/trt1.m3u8?tkn=glDgkQI80wsi6qxaTE8PSg&tms=1792616795&hst=de.livestream.ad&ip=131.117.140.217&utkn=373764deb8f068c84bdf1f764d8176f6&ch=trt-1-live
 #EXTINF:-1,TRT 1 HD FUTBOL
 http://89.187.191.41/TRT-1-HD-TR/video.m3u8
-#EXTINF:-1,TLC
-https://dogus-live.daioncdn.net/tlc/tlc.m3u8
 #EXTINF:-1,TLC HD
-https://sivrice.ecanlitvizle.live/tlctv.m3u8?tkn=Fu2dQZDEcGSyiaa-7J_w1g&tms=1790425233&hst=www.ecanlitvizle.live&ip=131.117.140.56&utkn=61ff48af48232abd93aa0668a5b1782f&ch=tlc-tv-canli
-#EXTINF:-1,DMAX
-http://185.32.44.154/ntvsport/index.m3u8
+http://kaeebdhn.yufengsmart.com:88/live/JYMX5PX6/TH3HPR8B/34128.ts
 #EXTINF:-1,DMAX HD
-https://tuzcu.ecanlitvizle.live/dmax.m3u8?tkn=tsBIiq_nuT9aRXjIrpZoOw&tms=1790425322&hst=www.ecanlitvizle.live&ip=131.117.140.56&utkn=61ff48af48232abd93aa0668a5b1782f&ch=d-max-canli
+http://kaeebdhn.yufengsmart.com:88/live/JYMX5PX6/TH3HPR8B/97787.ts
 #EXTINF:-1,TRT BELGESEL
 https://tv-trtbelgesel-dai.medya.trt.com.tr/master.m3u8
 #EXTINF:-1,A2 HD
