@@ -163,8 +163,8 @@ https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8
 http://tvzvezda.bonus-tv.ru/cdn/zvezdaplus/playlist.m3u8
 #EXTINF:-1,TV1000
 https://flussonic.mkpnet.ru/tv-aab84159a39fbe84/video.m3u8
-#EXTINF:-1,TV1000 KINO
-http://31.148.5.241/kanal_7/index.m3u8
+#EXTINF:-1,TV10000 RUSSKOYE KINO
+http://213.91.179.28:8000/play/a0bx
 #EXTINF:-1,TV1000 ACTION
 https://flussonic.mkpnet.ru/tv-0991ea2ac6292de8/video.m3u8
 #EXTINF:-1,KINOCAT
@@ -181,8 +181,6 @@ http://31.148.5.241/kanal_5/index.m3u8
 https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?e=2072611029&s=eqlTXebDP9wSWTZgre6BwQ&scheme=https
 #EXTINF:-1,KINO 1
 http://kino-1.catcast.tv/content/38617/index.m3u8
-#EXTINF:-1,TV10000 RUSSKOYE KINO
-http://213.91.179.28:8000/play/a0bx
 #EXTINF:-1,HOLLYWOOD
 http://iptv.prosto.tv:7000/ch50/video.m3u8
 #EXTINF:-1,INDIYSKOYE KINO
