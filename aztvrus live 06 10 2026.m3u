@@ -29,8 +29,8 @@ https://tv.gunaz.tv/hls/live.m3u8
 https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_tv/v1/vglive-sk-934820/main.m3u8
 #EXTINF:-1,SHOW PLUS MAHNI
 https://rtmp.showplus.tv/hls/myshow.m3u8
-#EXTINF:-1,KNTV MUSIK
-https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8b
+#EXTINF:-1,AYAZ TV
+https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8
 #EXTINF:-1,VOSTOK MUSIK
 http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
 #EXTINF:-1,MUSIK AZERBAJCAN
