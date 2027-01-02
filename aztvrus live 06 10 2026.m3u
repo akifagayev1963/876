@@ -145,7 +145,7 @@ https://s.tivix.co/Jmm4cRD_WZyqw-v_t9pwaQ/526/1798897635/index.m3u8
 https://streaming.televizor-24-tochka.ru/live/211.m3u8
 #EXTINF:-1,PYATNICA
 https://flussonic.mkpnet.ru/tv-7d5e5db805057e8f/video.m3u8
-#EXTINF:-1,РЕН ТВ
+#EXTINF:-1,RЕН ТВ
 https://s.tivix.co/g9ZweOEefGyHz_PZ7Uz9qQ/543/1798897356/index.m3u8
 #EXTINF:-1,TVC
 https://s.tivix.co/d3y5oD0J2vEWd3PYUEj43w/548/1798897288/index.m3u8
@@ -153,9 +153,9 @@ https://s.tivix.co/d3y5oD0J2vEWd3PYUEj43w/548/1798897288/index.m3u8
 https://s.tivix.co/8h-2IZmNhFXvT-FMwI9a-Q/561/1798896885/index.m3u8
 #EXTINF:-1,TNT
 https://s.tivix.co/0hXSqNktGyA0SMR_lYq82Q/547/1798897425/index.m3u8
-#EXTINF:-1,CTC
-https://s.domatv.net/Z2rzp_OuLmyrodVT9ku0Wg/591/1798641763/index.m3u8
-#EXTINF:-1,ТВ3
+#EXTINF:-1,STS LOVE
+https://s.tivix.co/W3HyfFaoqN7mV39GWtOiWg/123/1798898023/index.m3u8
+#EXTINF:-1,ТV3
 https://flussonic.mkpnet.ru/tv-b9ddf7deb3d25757/video.m3u8
 #EXTINF:-1,ZVEZDA 
 https://tvzvezda.bonus-tv.ru/cdn/tvzvezda/playlist.m3u8
@@ -181,8 +181,8 @@ http://31.148.5.241/kanal_5/index.m3u8
 https://bl.rutube.ru/livestream/c9e26bf5c003fd8d477200065ca1a05f/index.m3u8?e=2072611029&s=eqlTXebDP9wSWTZgre6BwQ&scheme=https
 #EXTINF:-1,KINO 1
 http://kino-1.catcast.tv/content/38617/index.m3u8
-#EXTINF:-1,HOLLYWOOD
-http://iptv.prosto.tv:7000/ch50/video.m3u8
+#EXTINF:-1,ZEE TV
+https://s.tivix.co/Vqx7XYZ3i5jKGYSBuhMFsQ/552/1798897834/index.m3u8
 #EXTINF:-1,INDIYSKOYE KINO
 http://188.113.190.12/329/index.m3u8
 #EXTINF:-1,TV 21
